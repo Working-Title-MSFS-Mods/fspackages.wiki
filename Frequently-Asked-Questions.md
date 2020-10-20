@@ -1,5 +1,12 @@
-## Frequently Asked Questions
+## CJ4
 
 **Should this red light be on?**
+
+Well the answer to this is quite interesting...
+
+
+## Garmin
+
+**What is a Garmin?**
 
 Well the answer to this is quite interesting...
