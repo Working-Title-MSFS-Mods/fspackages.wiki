@@ -14,7 +14,9 @@
 
 This is an issue in the sim where jet aircraft have the propeller aircraft mixture setting assigned to it.  Most likely scenario is your hardware was auto-assigned mixture to an axis or button.  Unbind the mixture and you should be good to go.
 
+### **My throttles don't move and FADEC doesn't appear to be working in the MFD engine gauges**
 
+If you are using a 3rd party livery or, as of MSFS patch 1.12.13.0 the new liveries for the CJ4, the panel.cfg file is overwriting our FADEC injection code.  You can either remove that panel.cfg file from your custom livery or use the first default CJ4 livery.
 
 ## Garmin
 
