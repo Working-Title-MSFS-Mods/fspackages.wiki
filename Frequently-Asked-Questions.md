@@ -9,4 +9,4 @@ Well the answer to this is quite interesting...
 
 **What is a Garmin?**
 
-Well the answer to this is quite interesting...It is a portmanteau of the founders of Garmin, Gary Burrell and Min Kao
+Well the answer to this is quite interesting...It is a portmanteau of the founders of Garmin, **Gar**y Burrell and **Min** Kao
