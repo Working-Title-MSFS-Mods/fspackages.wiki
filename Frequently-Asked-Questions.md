@@ -2,6 +2,7 @@
 
 **How do I enable simbrief imports?**
 
+When creating a Simbrief flight, you can get your PILOT ID in the Optional Entries section
 ![](https://media.discordapp.net/attachments/767173307681341464/767333228528271400/unknown.png)
 
 
