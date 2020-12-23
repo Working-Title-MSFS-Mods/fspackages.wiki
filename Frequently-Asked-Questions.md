@@ -10,6 +10,12 @@
 
 3) Now you must recall your flightplan.  Go to IDX -> Page 2 -> ROUTE MENU -> FPLN RECALL.  Once the flight plan has been imported, you'll be sent to the FPLN page to execute the changes. 
 
+### **Why are my engines lights on but won't start?**
+
+This is an issue in the sim where jet aircraft have the propeller aircraft mixture setting assigned to it.  Most likely scenario is your hardware was auto-assigned mixture to an axis or button.  Unbind the mixture and you should be good to go.
+
+
+
 ## Garmin
 
 **What is a Garmin?**
