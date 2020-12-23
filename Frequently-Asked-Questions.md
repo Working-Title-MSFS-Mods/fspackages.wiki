@@ -1,8 +1,8 @@
 ## CJ4
 
-**Should this red light be on?**
+**How do I enable simbrief imports?**
 
-Well the answer to this is quite interesting...
+![](https://media.discordapp.net/attachments/767173307681341464/767333228528271400/unknown.png)
 
 
 ## Garmin
