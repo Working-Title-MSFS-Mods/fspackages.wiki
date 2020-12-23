@@ -28,7 +28,7 @@ Simply leave the winds input blank.
 
 ### **Why can't I center the PLAN page onto the aircraft anymore?**
 
-This is an unintended feature that we plan to remove for accuracy.  The PLAN view only centers on waypoints and can be adjusted through the FMC MFD ADV button.  If you would like to have the aircraft centered, the mode you want is PPOS which is aircraft centered and is heading up instead of north up in PLAN view.
+This is an unintended feature that we plan to remove for accuracy.  The PLAN view only centers on waypoints and can be adjusted through the FMC MFD ADV button.  If you would like to have the aircraft centered, the mode you want is PPOS (Present Position).
 
 ## Garmin
 
