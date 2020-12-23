@@ -20,7 +20,7 @@ If you are using a 3rd party livery or, as of MSFS patch 1.12.13.0 the new liver
 
 ### **I'm climbing at full power but I can't speed up once I level off in cruise?**
 
-The likely scenario is that you were climbing at too low an airspeed.  Once you reach high altitudes, the low airspeed brings you onto the backside of the power curve and the only want to gain airspeed would be to descend.  To prevent this, the recommended climb profile is 240kts/Mach .64.  The aircraft will currently automatically switch to Mach climb hold when 240kts = Mach .64 (This typically occurs around 29-30,000ft)
+The likely scenario is that you were climbing at too low an airspeed.  Once you reach high altitudes, the low airspeed brings you onto the backside of the power curve and the only way to gain airspeed would be to descend.  To prevent this, the recommended climb profile is 240kts/Mach .64.  The aircraft will currently automatically switch to Mach climb hold when 240kts = Mach .64 (This typically occurs around 29-30,000ft)
 
 ## Garmin
 
