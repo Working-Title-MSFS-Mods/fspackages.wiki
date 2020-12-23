@@ -1,6 +1,6 @@
 ## CJ4
 
-**How do I enable simbrief imports?**
+### ## # **How do I enable simbrief imports?**
 
 1) When creating a Simbrief flight, you can get your PILOT ID in the Optional Entries section.  Your simbrief username is not the same as your PILOT ID.  
 
