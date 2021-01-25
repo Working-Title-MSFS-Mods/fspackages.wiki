@@ -28,8 +28,8 @@ The indication for active AP modes is run via LVars (read-only)
 ## Upper panel (above PFD)
 * H:Generic_Upr_Push_NAV
 * H:Generic_Upr_Push_PFD_MENU
-* H:Generic_Upr_RANGE_INC (Map Zoom)
-* H:Generic_Upr_RANGE_DEC (Map Zoom)
+* H:Generic_Upr_RANGE_INC _(Map Zoom)_
+* H:Generic_Upr_RANGE_DEC _(Map Zoom)_
 
 ## Lower panel (below MFD)
 * H:Generic_Lwr_Push_MEM1_1
