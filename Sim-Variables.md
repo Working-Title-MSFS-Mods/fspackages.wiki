@@ -14,7 +14,7 @@ The triggers for AP modes are H Events which stock SimConnect has no access to. 
 * FLC - H:WT_CJ4_AP_FLC_PRESSED
 
 ## AP Mode indicators
-The indication for active AP modes is run via LVars
+The indication for active AP modes is run via LVars (read-only)
 
 * HDG - L:WT_CJ4_HDG_ON
 * LNAV - L:WT_CJ4_NAV_ON
