@@ -28,8 +28,19 @@ The indication for active AP modes is run via LVars (read-only)
 ## Upper panel (above PFD)
 * `H:Generic_Upr_Push_NAV`
 * `H:Generic_Upr_Push_PFD_MENU`
-* `H:Generic_Upr_RANGE_INC` _(Map Zoom)_
-* `H:Generic_Upr_RANGE_DEC` _(Map Zoom)_
+* `H:Generic_Upr_RANGE_INC` (Map Zoom)
+* `H:Generic_Upr_RANGE_DEC` (Map Zoom)
+* `H:Generic_Upr_MENU_ADV_DEC`
+* `H:Generic_Upr_MENU_ADV_INC`
+* `H:Generic_Upr_Data_DEC`
+* `H:Generic_Upr_Data_INC`
+* `H:Generic_Upr_Data_PUSH`
+* `H:Generic_Upr_Push_ESC`
+* `H:Generic_Upr_Push_ET`
+* `H:Generic_Upr_Push_FRMT`
+* `H:Generic_Upr_Push_TERR_WX`
+* `H:Generic_Upr_Push_TFC`
+* `H:Generic_Upr_Push_REFS_MENU`
 
 ## Lower panel (below MFD)
 * `H:Generic_Lwr_Push_MEM1_1`
@@ -37,6 +48,13 @@ The indication for active AP modes is run via LVars (read-only)
 * `H:Generic_Lwr_Push_MEM3_1`
 * `H:Generic_Lwr_Push_CKLST_1`
 * `H:Generic_Lwr_Push_PASSBRIEF_1`
+* `H:Generic_Lwr_Push_ESC`
+* `H:Generic_Lwr_Push_UPR_MENU`
+* `H:Generic_Lwr_Push_LWR_MENU`
+* `H:Generic_Lwr_Push_TERR_WX`
+* `H:Generic_Lwr_Push_TFC`
+* `H:Generic_Lwr_Push_SYS`
+* `H:Generic_Lwr_Push_ENG`
 
 ## FMC Buttons
 * H:CJ4_FMC_1_BTN_IDX
