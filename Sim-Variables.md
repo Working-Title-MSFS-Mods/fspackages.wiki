@@ -55,6 +55,13 @@ The indication for active AP modes is run via LVars (read-only)
 * `H:Generic_Lwr_Push_TFC`
 * `H:Generic_Lwr_Push_SYS`
 * `H:Generic_Lwr_Push_ENG`
+* `H:Generic_Lwr_JOYSTICK_UP`
+* `H:Generic_Lwr_JOYSTICK_DOWN`
+* `H:Generic_Lwr_JOYSTICK_LEFT`
+* `H:Generic_Lwr_JOYSTICK_RIGHT`
+* `H:Generic_Lwr_Push_ZOOM_INC`
+* `H:Generic_Lwr_Push_ZOOM_DEC`
+* `H:Generic_Lwr_Push_Chart_1`
 
 ## FMC Buttons
 * H:CJ4_FMC_1_BTN_IDX
