@@ -22,11 +22,12 @@ The indication for active AP modes is run via LVars (read-only)
 
 * HDG - `L:WT_CJ4_HDG_ON`
 * LNAV - `L:WT_CJ4_NAV_ON`
-* APPR - n/a
+* APPR - A:AUTOPILOT APPROACH HOLD (default)
 * VNAV - `L:WT_CJ4_VNAV_ON`
 * VS - `L:WT_CJ4_VS_ON`
 * FLC - `L:WT_CJ4_FLC_ON`
 * ALT - `L:WT_CJ4_ALT_HOLD`
+* ALT - `AUTOPILOT ALTITUDE LOCK VAR:1` (is now indexed to get preselect altitude)
 
 ## Upper panel (above PFD)
 * `H:Generic_Upr_Push_NAV`
@@ -69,6 +70,9 @@ The indication for active AP modes is run via LVars (read-only)
 * `H:Generic_Lwr_Data_INC`
 * `H:Generic_Lwr_DATA_PUSH`
 * `H:Generic_Lwr_DATA_PUSH_LONG`
+
+# LIGHT
+* `L:LIGHTING_Knob_Master` from 0-100 (100 is default) for Cockpit Panel lights
 
 ## FMC Buttons
 * H:CJ4_FMC_1_BTN_IDX
