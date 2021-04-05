@@ -10,7 +10,7 @@ The triggers for AP modes are H Events which stock SimConnect has no access to. 
 
 * HDG - `H:WT_CJ4_AP_HDG_PRESSED`
 * LNAV - `H:WT_CJ4_AP_NAV_PRESSED`
-* APPR - `H:WT_CJ4_AP_APPR_PRESSED`
+* APPR - n/a
 * VNAV - `H:WT_CJ4_AP_VNAV_PRESSED`
 * VS - `H:WT_CJ4_AP_VS_PRESSED`
 * FLC - `H:WT_CJ4_AP_FLC_PRESSED`
