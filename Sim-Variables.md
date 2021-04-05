@@ -71,7 +71,7 @@ The indication for active AP modes is run via LVars (read-only)
 * `H:Generic_Lwr_DATA_PUSH`
 * `H:Generic_Lwr_DATA_PUSH_LONG`
 
-# LIGHT
+## LIGHT
 * `L:LIGHTING_Knob_Master` from 0-100 (100 is default) for Cockpit Panel lights
 
 ## FMC Buttons
