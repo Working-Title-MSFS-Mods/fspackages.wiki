@@ -21,13 +21,16 @@ The triggers for AP modes are H Events which stock SimConnect has no access to. 
 The indication for active AP modes is run via LVars (read-only)
 
 * HDG - `L:WT_CJ4_HDG_ON`
+* HDG SELECT - `AUTOPILOT HEADING LOCK DIR:1`
 * LNAV - `L:WT_CJ4_NAV_ON`
 * APPR - n/a
 * VNAV - `L:WT_CJ4_VNAV_ON`
 * VS - `L:WT_CJ4_VS_ON`
+* V/S SELECT - `AUTOPILOT VERTICAL LOCK DIR:1`
 * FLC - `L:WT_CJ4_FLC_ON`
+* IAS SELECT - `AUTOPILOT AIRSPEED LOCK DIR:1`
 * ALT - `L:WT_CJ4_ALT_HOLD`
-* ALT - `AUTOPILOT ALTITUDE LOCK VAR:1` (is now indexed to get preselect altitude)
+* ALT SELECT - `AUTOPILOT ALTITUDE LOCK VAR:1`
 
 ## Upper panel (above PFD)
 * `H:Generic_Upr_Push_NAV`
